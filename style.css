@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffefba, #ffe259);
+  text-align: center; /* everything centered by default */
+  color: #333;
+}
+
+/* Poster Container */
+.poster {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Title Styling */
+.main-title {
+  font-size: 60px;
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  color: #ff4500;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #ffd700, 0 0 20px #ff6347;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+/* Description */
+.description {
+  font-size: 20px;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: 0 auto 40px auto;
+  font-style: italic;
+  text-align: center;
+  color: #8B0000;
+}
+
+/* Photo Styling */
+.photo img {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  margin-bottom: 40px;
+  border: 8px solid #ffd700;
+}
+
+/* Event Details Box */
+.details {
+  background: #fff8dc;
+  display: inline-block;
+  padding: 25px 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Event Details Heading */
+.details h2 {
+  color: #8B0000;
+  margin-bottom: 15px;
+  text-decoration: underline;
+}
+
+/* Event Details Text */
+.details p {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: 500;
+}
